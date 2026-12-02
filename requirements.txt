@@ -1,0 +1,14 @@
+# provided by the Kaggle base image; listed for anyone running elsewhere
+torch
+torchvision
+timm
+numpy
+pandas
+scikit-learn
+opencv-python
+matplotlib
+seaborn
+tqdm
+Pillow
+huggingface_hub
+kagglehub
